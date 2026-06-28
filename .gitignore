@@ -1,0 +1,28 @@
+# Java/Spring Boot
+*.class
+*.jar
+*.war
+target/
+*.iml
+.idea/
+out/
+
+# Node/React
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# IDE
+.vscode/
+.DS_Store
+*.swp
+
+# Logs
+*.log
+logs/
+
+# Database
+*.sql
+!schema.sql
